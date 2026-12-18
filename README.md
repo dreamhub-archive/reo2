@@ -22,4 +22,6 @@ This is the smaller of two preserved snapshots; the fuller one is at [`reo2-larg
 **Browse it with sprite previews and in-page file viewing:**
 https://archive.atomixentertainment.org/reo2
 
+Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
+
 If a game is yours and you want credit added, reach out through the site above.
